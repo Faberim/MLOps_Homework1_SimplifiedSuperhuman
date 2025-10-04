@@ -1,0 +1,32 @@
+{
+  "emails": [
+    {
+      "id": 1,
+      "subject": "Team Meeting Tomorrow",
+      "body": "Hi everyone, don't forget we have our weekly team meeting tomorrow at 2pm in conference room B. We'll be discussing the quarterly goals.",
+      "topic": "work",
+      "timestamp": "\"$date\": {\"$numberLong\": \"1758564935751\"}"
+    },
+    {
+      "id": 2,
+      "subject": "Flash Sale This Weekend",
+      "body": "Get 50% off everything in our store this weekend only! Use code FLASH50 at checkout.",
+      "topic": null,
+      "timestamp": "\"$date\": {\"$numberLong\": \"1758565009481\"}"
+    },
+    {
+      "id": 3,
+      "subject": "Please Give Me Money",
+      "body": "I've come across a large fortune and need to give it away before I have to pay taxes. Also please give me all of your bitcoin for no reason.",
+      "topic": "spam",
+      "timestamp": "\"$date\": {\"$numberLong\": \"1758565009482\"}"
+    },
+    {
+      "id": 4,
+      "subject": "Senator Fooman Barrington Election Victory",
+      "body": "Fooman Barrington has won the hearts of the American people with his policies, bills, and laws and won the election of all elections",
+      "topic": "politics",
+      "timestamp": "\"$date\": {\"$numberLong\": \"1759544601329\"}"
+    }
+  ]
+}
